@@ -539,7 +539,7 @@ def plot_delta_distributions(
 
     ax.grid(False)
     ax.axhline(0.0, color="0.4", linestyle="--", linewidth=1.0, alpha=0.7)
-    ax.set_xlabel("Session Order")
+    ax.set_xlabel("Mode Order")
     ax.set_ylabel(f"{DELTA_PSI_THETA_TEX} (Second − First)")
     ax.set_title("Task Mode Order Effect")
 
